@@ -1,16 +1,31 @@
-## Hi there 👋
 
-<!--
-**ronxalld/ronxalld** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Olá! Eu sou Ronald Almeida 👋</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">Estudante de Análise e Desenvolvimento de Sistemas</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 👨‍💻 Sobre mim
+
+- 🎓 Estudante de Análise e Desenvolvimento de Sistemas (ADS).
+- 💻 Desenvolvedor em formação.
+- 📚 Atualmente estudando Java, Python e Banco de Dados.
+- 🎯 Buscando evoluir minhas habilidades em desenvolvimento de software.
+
+### 🛠️ Tecnologias e Ferramentas
+
+<div>
+  <img src="https://skillicons.dev/icons?i=python,java,mysql,git,github,vscode" />
+</div>
+
+### 📚 Atualmente estudando
+
+- Lógica de Programação e estruturas de dados.
+- Programação em Python.
+- Programação Orientada a Objetos com Java.
+- Banco de Dados e SQL.
+- Git e GitHub.
+
+### 🚀 Projetos
+
+Em breve, meus projetos estarão disponíveis aqui!
